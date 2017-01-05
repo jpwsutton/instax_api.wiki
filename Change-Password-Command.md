@@ -2,7 +2,9 @@
 
 This command allows you to change the 4 digit pin that is can be used to secure the Instax SP2.
 
-### Example Command
+#### Command Code: 192
+
+### Example Command Payload
 
 <table>
   <tr>
@@ -12,13 +14,27 @@ This command allows you to change the 4 digit pin that is can be used to secure 
     <td>Notes</td>
   </tr>
   <tr>
-    <td colspan="4">Header</td>
+    <td>Byte 1</td>
+    <td>Empty Byte</td>
+    <td>0</td>
+    <td></td>
   </tr>
   <tr>
-    <td>Byte 1</td>
-    <td>Start Byte</td>
-    <td>36</td>
-    <td>Always the same</td>
+    <td>Byte 2</td>
+    <td>Empty Byte</td>
+    <td>0</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Byte 3</td>
+    <td>New Pin Code MSB</td>
+    <td>04</td>
+    <td rowspan="2">New Pin Code: 1111</td>
+  </tr>
+  <tr>
+    <td>Byte 4</td>
+    <td>New Pin Code LSB</td>
+    <td>57</td>
   </tr>
 </table>
 
