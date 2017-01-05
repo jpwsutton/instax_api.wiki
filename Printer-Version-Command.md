@@ -4,6 +4,9 @@ This command requests the Firmware and Hardware versions of the printer. It's us
 
 #### Command Code: 192
 
+### Example Command Payload
+No Payload
+
 ### Example Response
 <table>
   <tr>
@@ -13,36 +16,75 @@ This command requests the Firmware and Hardware versions of the printer. It's us
     <td>Notes</td>
   </tr>
   <tr>
-    <td>Byte 1</td>
+     <td colspan="4">Payload</td>
+   </tr>
+   <tr>
+     <td>Byte 12</td>
+     <td>Return Code</td>
+     <td>00</td>
+     <td>See [Return Codes](https://github.com/jpwsutton/instax_api/wiki/Return-Codes)</td>
+   </tr>
+   <tr>
+     <td>Byte 13</td>
+     <td></td>
+     <td>00</td>
+     <td>Unknown..</td>
+   </tr>
+   <tr>
+     <td>Byte 14</td>
+     <td></td>
+     <td>00</td>
+     <td>Unknown..</td>
+   </tr>
+   <tr>
+     <td>Byte 15</td>
+     <td></td>
+     <td>27</td>
+     <td>Unknown..</td>
+   </tr>
+  <tr>
+    <td>Byte 16</td>
     <td>Unused MSB</td>
-    <td>36</td>
-    <td rowspan="2">Unused in App, unknown..</td>
+    <td>01</td>
+    <td rowspan="2">Decoded in app, unused.</td>
   </tr>
   <tr>
-    <td>Byte 2</td>
+    <td>Byte 17</td>
     <td>Unused LSB</td>
-    <td>36</td>
+    <td>01</td>
   </tr>
   <tr>
-    <td>Byte 3</td>
+    <td>Byte 18</td>
     <td>Firmware Version MSB</td>
-    <td>36</td>
+    <td>01</td>
     <td rowspan="2">Firmware Version</td>
   </tr>
   <tr>
-    <td>Byte 4</td>
+    <td>Byte 19</td>
     <td>Firmware Version LSB</td>
-    <td>36</td>
+    <td>13</td>
   </tr>
   <tr>
-    <td>Byte 5</td>
+    <td>Byte 20</td>
     <td>Hardware Version MSB</td>
-    <td>36</td>
+    <td>00</td>
     <td rowspan="2">Hardware Version</td>
   </tr>
   <tr>
-    <td>Byte 6</td>
+    <td>Byte 21</td>
     <td>Hardware Version LSB</td>
-    <td>36</td>
+    <td>00</td>
+  </tr>
+  <tr>
+    <td>Byte 22</td>
+    <td></td>
+    <td>00</td>
+    <td>Unknown..</td>
+  </tr>
+  <tr>
+    <td>Byte 23</td>
+    <td></td>
+    <td>00</td>
+    <td>Unknown..</td>
   </tr>
 </table>

@@ -2,7 +2,7 @@
 
 This command allows you to change the 4 digit pin that is can be used to secure the Instax SP2.
 
-#### Command Code: 192
+#### Command Code: 182
 
 ### Example Command Payload
 
@@ -13,6 +13,9 @@ This command allows you to change the 4 digit pin that is can be used to secure 
     <td>Hex</td>
     <td>Notes</td>
   </tr>
+  <tr>
+     <td colspan="4">Payload</td>
+   </tr>
   <tr>
     <td>Byte 1</td>
     <td>Empty Byte</td>
@@ -39,3 +42,4 @@ This command allows you to change the 4 digit pin that is can be used to secure 
 </table>
 
 ### Example Response
+Plain Response, no payload

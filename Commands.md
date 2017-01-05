@@ -80,13 +80,13 @@
     <td>00</td>
   </tr>
  <tr>
-    <td colspan="4">**Payload**</td>
+    <td colspan="4">Payload</td>
   </tr>
   <tr>
-     <td colspan="4">*Payload bytes go here...*</td>
+     <td colspan="4">Payload bytes go here.</td>
    </tr>
  <tr>
-    <td colspan="4">**Footer**</td>
+    <td colspan="4">Footer</td>
   </tr>
  <tr>
     <td>Byte 13</td>
