@@ -32,9 +32,9 @@ No Payload
    </tr>
    <tr>
      <td>Byte 14</td>
-     <td></td>
+     <td>Ejecting</td>
      <td>00</td>
-     <td>Unknown..</td>
+     <td>(b14 >> 2 )& 1</td>
    </tr>
    <tr>
      <td>Byte 15</td>
