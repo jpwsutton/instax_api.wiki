@@ -4,7 +4,7 @@
   - [Unknown - 80](#)
   - [Unknown - 81](#)
   - [Send Photo - 82](#)
-  - [Unknown - 176](#)
+  - [Lock / Unlock printer - 176](https://github.com/jpwsutton/instax_api/wiki/Printer-Lock-Unlock-Command)
   - [Unknown - 179](#)
   - [Change Password - 182](https://github.com/jpwsutton/instax_api/wiki/Change-Password-Command)
   - [Printer Version - 192](https://github.com/jpwsutton/instax_api/wiki/Printer-Version-Command)
