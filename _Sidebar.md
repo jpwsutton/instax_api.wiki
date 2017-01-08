@@ -1,8 +1,8 @@
 # Packets
 - [Packet Overview](https://github.com/jpwsutton/instax_api/wiki/Commands)
   - [Printer Specifications - 79](https://github.com/jpwsutton/instax_api/wiki/Printer-Info)
-  - [Unknown - 80](#)
-  - [Unknown - 81](#)
+  - [Reset Image - 80](https://github.com/jpwsutton/instax_api/wiki/Printer-Reset-Image)
+  - [Prepare for Image - 81](https://github.com/jpwsutton/instax_api/wiki/Printer-Prepare-For-Image)
   - [Send Photo - 82](#)
   - [Lock / Unlock printer - 176](https://github.com/jpwsutton/instax_api/wiki/Printer-Lock-Unlock-Command)
   - [Unknown - 179](#)
