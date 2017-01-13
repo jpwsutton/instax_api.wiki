@@ -107,4 +107,66 @@ This command is sent just before the command that actually sends the image, it c
 </table>
 
 ### Example Response
-Plain Response, no payload
+
+If the response is 20 bytes long, then the value returned should be     `480`, otherwise, bytes 18 and 19 should be extracted.
+
+<table>
+  <tr>
+    <td>Byte</td>
+    <td>Description</td>
+    <td>Hex</td>
+    <td>Notes</td>
+  </tr>
+  <tr>
+     <td colspan="4">Payload</td>
+   </tr>
+   <tr>
+     <td>Byte 12</td>
+     <td>Return Code</td>
+     <td>00</td>
+     <td>See [Return Codes](https://github.com/jpwsutton/instax_api/wiki/Return-Codes)</td>
+   </tr>
+   <tr>
+     <td>Byte 13</td>
+     <td></td>
+     <td>00</td>
+     <td>Unknown..</td>
+   </tr>
+   <tr>
+     <td>Byte 14</td>
+     <td></td>
+     <td>00</td>
+     <td>Unknown..</td>
+   </tr>
+   <tr>
+     <td>Byte 15</td>
+     <td></td>
+     <td>3a</td>
+     <td>Unknown..</td>
+   </tr>
+   <tr>
+     <td>Byte 16</td>
+     <td></td>
+     <td>00</td>
+     <td></td>
+   </tr>
+   <tr>
+     <td>Byte 17</td>
+     <td></td>
+     <td>00</td>
+     <td></td>
+
+   </tr>
+   <tr>
+     <td>Byte 18</td>
+     <td></td>
+     <td>ea</td>
+     <td rowspan="2">Two Byte Int: 60000 (dec)</td>
+   </tr>
+   <tr>
+     <td>Byte 19</td>
+     <td></td>
+     <td>60</td>
+   </tr>
+
+</table>

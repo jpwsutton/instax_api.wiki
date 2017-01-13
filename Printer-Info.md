@@ -115,13 +115,13 @@ No Payload
   </tr>
   <tr>
     <td>Byte 28</td>
-    <td>Unknown MSB</td>
+    <td>Max Message Size MSB</td>
     <td>ea</td>
-    <td rowspan="2">Unknown 2 Byte Int: 60000 (dec)</td>
+    <td rowspan="2">Max Message size: 60000 (dec)</td>
   </tr>
   <tr>
     <td>Byte 29</td>
-    <td>Unknown LSB</td>
+    <td>Max Message Size </td>
     <td>60</td>
   </tr>
   <tr>
