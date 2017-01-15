@@ -39,5 +39,14 @@ for msg in range(numberOfMessages):
     copyArray(src=imagePayload, srcPos=(maxPayloadSize * msg), dst=packet, dstPos=4, length=maxPayloadSize)
 
     messageToSend = generatePayload(82, packet)
+    msgResponse = sendMessage(messageToSend)
+    processedMsg = processResponse(msgResponse)
+
+    if processedMsg.response == ErrorCodes.Error:
+        # We have failed to send the message somehow
+        break;
+
+
+# We should have sent all the messages successfully now
 
 ```
