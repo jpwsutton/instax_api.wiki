@@ -1,3 +1,6 @@
+# Hints and Tips
+ - [Raspberry Pi Connection Stability](https://github.com/jpwsutton/instax_api/wiki/Rpi-Connection)
+
 # Packets
 - [Packet Overview](https://github.com/jpwsutton/instax_api/wiki/Commands)
   - [79 -- Printer Specifications](https://github.com/jpwsutton/instax_api/wiki/Printer-Info)
